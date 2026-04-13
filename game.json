@@ -1,0 +1,21 @@
+{
+  "id": "duck-blaster",
+  "name": "Duck Blaster",
+  "version": "1.0.0",
+  "description": "Tough duck with a helmet blasts nature enemies in endless side-scrolling mayhem!",
+  "cover": "assets/cover.png",
+  "controls": {
+    "type": "keyboard",
+    "shim": true,
+    "mapping": {
+      "up":    ["ArrowUp",    "axis_up"],
+      "down":  ["ArrowDown",  "axis_down"],
+      "left":  ["ArrowLeft",  "axis_left"],
+      "right": ["ArrowRight", "axis_right"],
+      "shoot": [" ",          "button_1"],
+      "jump":  ["b",          "button_2"],
+      "bomb":  ["x",          "button_0"],
+      "start": ["Enter",      "button_9"]
+    }
+  }
+}
